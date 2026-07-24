@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Temporal Identity System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- Background grid -->
+
+    <div class="grid"></div>
+
+
+    <!-- ========================= -->
+    <!-- BOOT SCREEN                -->
+    <!-- ========================= -->
+
+    <section id="boot-screen">
+
+
+        <div class="system-header">
+
+            <div class="logo">
+                TVA
+            </div>
+
+            <div class="system-title">
+                TEMPORAL VARIANCE AUTHORITY
+            </div>
+
+        </div>
+
+
+        <div class="boot-content">
+
+
+            <div class="terminal">
+
+                <p id="boot-line-1"></p>
+
+                <p id="boot-line-2"></p>
+
+                <p id="boot-line-3"></p>
+
+                <p id="boot-line-4"></p>
+
+                <p id="boot-line-5"></p>
+
+            </div>
+
+
+            <div class="progress-container">
+
+                <div id="progress-bar"></div>
+
+            </div>
+
+
+            <div id="progress-text">
+                0%
+            </div>
+
+
+            <div id="access-granted">
+
+                ACCESS GRANTED
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- ========================= -->
+    <!-- PROFILE SCREEN             -->
+    <!-- ========================= -->
+
+    <section id="profile-screen">
+
+
+        <header>
+
+
+            <div class="logo">
+                TVA
+            </div>
+
+
+            <div class="header-status">
+
+                SYSTEM STATUS:
+
+                <span>
+                    ONLINE
+                </span>
+
+            </div>
+
+
+        </header>
+
+
+
+        <main>
+
+
+            <div class="profile-card">
+
+
+                <!-- Card header -->
+
+                <div class="card-top">
+
+                    <span>
+                        VARIANT IDENTIFICATION RECORD
+                    </span>
+
+                    <span>
+                        CLASSIFIED
+                    </span>
+
+                </div>
+
+
+
+                <!-- Identity -->
+
+                <div class="identity">
+
+
+                    <div class="avatar">
+
+                        YS
+
+                    </div>
+
+
+
+                    <div class="identity-info">
+
+
+                        <p class="label">
+
+                            VARIANT IDENTIFIED
+
+                        </p>
+
+
+                        <h1>
+
+                            YOGESH SHARMA
+
+                        </h1>
+
+
+                        <p class="title">
+
+                            ASPIRING FINANCE PROFESSIONAL
+
+                        </p>
+
+
+                        <p>
+
+                            VARIANT ID:
+
+                            <strong>
+                                YS-001
+                            </strong>
+
+                        </p>
+
+
+                        <p>
+
+                            STATUS:
+
+                            <span class="active">
+                                ACTIVE
+                            </span>
+
+                        </p>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+                <div class="divider"></div>
+
+
+
+                <!-- Navigation -->
+
+                <div class="navigation">
+
+
+                    <button onclick="showSection('profile')">
+
+                        PROFILE
+
+                    </button>
+
+
+                    <button onclick="showSection('records')">
+
+                        CERTIFICATION
+
+                    </button>
+
+
+                    <button onclick="showSection('projects')">
+
+                        PROJECTS
+
+                    </button>
+
+
+                    <button onclick="showSection('research')">
+
+                        RESEARCH
+
+                    </button>
+
+
+                    <button onclick="openLinkedIn()">
+
+                        LINKEDIN
+
+                    </button>
+
+
+                </div>
+
+
+
+                <!-- ========================= -->
+                <!-- CONTENT AREA               -->
+                <!-- ========================= -->
+
+                <div id="content">
+
+
+                    <!-- PROFILE -->
+
+                    <div id="profile-content">
+
+
+                        <h2>
+
+                            VARIANT PROFILE
+
+                        </h2>
+
+
+                        <p>
+
+                            A commerce student exploring
+                            finance, investments, and technology.
+
+                        </p>
+
+
+                        <p>
+
+                            Currently pursuing B.Com and CA Foundation
+                            while building practical knowledge in
+                            financial markets and developing projects
+                            that combine finance and technology.
+
+                        </p>
+
+
+                    </div>
+
+
+
+                    <!-- CERTIFICATION -->
+
+                    <div
+                        id="records-content"
+                        class="hidden">
+
+
+                        <h2>
+
+                            CERTIFICATION RECORD
+
+                        </h2>
+
+
+                        <div class="record">
+
+
+                            <strong>
+
+                                NISM SERIES V-A
+
+                            </strong>
+
+
+                            <span>
+
+                                Mutual Fund Distributors
+                                Certification Examination
+
+                            </span>
+
+
+                            <span>
+
+                                Score:
+                                80 / 100
+
+                            </span>
+
+
+                            <span>
+
+                                Issued:
+                                July 2026
+
+                            </span>
+
+
+                            <span>
+
+                                Valid Until:
+                                July 2029
+
+                            </span>
+
+
+                        </div>
+
+
+                    </div>
+
+
+
+                    <!-- PROJECTS -->
+
+                    <div
+                        id="projects-content"
+                        class="hidden">
+
+
+                        <h2>
+
+                            PROJECT ARCHIVES
+
+                        </h2>
+
+
+                        <div class="project">
+
+
+                            <strong>
+
+                                TEMPORAL IDENTITY SYSTEM
+
+                            </strong>
+
+
+                            <span>
+
+                                An NFC-enabled digital identity
+                                project combining web development,
+                                interactive UI design, and
+                                physical identity-card design.
+
+                            </span>
+
+
+                        </div>
+
+
+                    </div>
+
+
+
+                    <!-- RESEARCH -->
+
+                    <div
+                        id="research-content"
+                        class="hidden">
+
+
+                        <h2>
+
+                            RESEARCH & ACADEMIC WORK
+
+                        </h2>
+
+
+                        <div class="project">
+
+
+                            <strong>
+
+                                LINGUISTIC DIVERSITY IN INDIA
+
+                            </strong>
+
+
+                            <span>
+
+                                An academic study examining the
+                                scope and significance of India's
+                                linguistic diversity, including
+                                its cultural, social, and political
+                                dimensions.
+
+                            </span>
+
+
+                            <span>
+
+                                The study also explores challenges
+                                surrounding language preservation,
+                                accessibility, and the role of
+                                linguistic diversity in India's
+                                pluralistic identity.
+
+                            </span>
+
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- Footer -->
+
+            <footer>
+
+                TEMPORAL VARIANCE AUTHORITY
+
+                <span>
+                    •
+                </span>
+
+                DIGITAL IDENTITY SYSTEM
+
+            </footer>
+
+
+        </main>
+
+
+    </section>
+
+
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>
